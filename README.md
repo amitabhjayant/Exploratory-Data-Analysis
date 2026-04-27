@@ -1,1 +1,1 @@
-# Exploratory-Data-Analysis
+A complete end-to-end data science project analyzing Zomato restaurant data. This project covers the full data science pipeline including data cleaning, exploratory data analysis (EDA), visualization, and deriving actionable insights about restaurant ratings, costs, cuisines, and location-based trends.
